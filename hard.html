@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hard.css">
+</head>
+<body>
+    <form onsubmit="return validation();" method = "POST">
+    <div class="name-container">
+        <label for="name" id="name_label">Name:</label>
+        <input type="text" name="name" id="name">
+        <span id="name_error">Please enter a valid name</span>
+    </div>
+    <br>
+    <div class="age-container">
+      <label  id="age_label"  for="name">Age:</label>
+      <input type="text" name="age" id="age">
+      <span id="age_error">Please enter a valid age</span>
+    </div>
+    <input type="text" name="name" minlength="2" required>
+    <input type="number" name="age" min="0" max="120" required>
+
+    <script src="hard.js"></script>
+    </form>
+</body>
+</html>
